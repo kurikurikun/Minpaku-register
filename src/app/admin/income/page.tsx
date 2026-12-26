@@ -255,7 +255,12 @@ export default async function IncomePage({ searchParams }: { searchParams: { hou
                 <li>Download the Excel above.</li>
                 <li>Log in at <a className="underline" href="https://portal.pcdesknext.eltax.lta.go.jp/group-u/login/userLogin" target="_blank" rel="noreferrer">eLTAX PCdesk</a> with your My Number card (card face up in the reader).</li>
                 <li>Choose 【宿泊税】納入申告書（定額）, enter {tax.totals.taxable} 泊 / {yen(tax.tax)}, and attach the 月計表 Excel.</li>
-                <li>Submit to 広島県西部県税事務所長 and note the 申告受付番号.</li>
+                <li>
+                  Input this data
+                  <div>広島県西部県税事務所長</div>
+                  <div>{house?.tax_facility || house?.name}</div>
+                  {house?.address && <div>{house.address}</div>}
+                </li>
               </ol>
               <p className="mt-2 text-neutral-500">
                 Guide: <a className="underline" href="https://www.pref.hiroshima.lg.jp/site/zei/syukuhaku-tetuduki.html" target="_blank" rel="noreferrer">広島県 宿泊税の手続き</a>
