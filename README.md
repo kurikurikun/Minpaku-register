@@ -56,7 +56,8 @@ In the Sheet's `Houses` tab (seeded with `shinagawa` and `hayama`):
   Connect calendars → Connect to another website → copy the link). Upcoming reservations then
   appear on the New booking form; tap one to fill in the dates and confirmation code.
 - `notify_email` — who gets the "check-in complete" email for that house
-- `address`, `license_no` (届出番号) — for your records
+- `address` — shown in the eLTAX filing steps on the Income page, with `tax_facility` (the registered facility name)
+- `license_no` (届出番号) — for your records
 
 Add a row to add a house. Don't change an `id` once it has bookings.
 
