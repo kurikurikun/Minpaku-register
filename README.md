@@ -77,6 +77,7 @@ House settings (Houses tab): `cleaning_fee`, `manager_name`, `manager_pct`, and 
 2. Copy the EN or JA message and send it via Airbnb / Booking.com / email.
 3. Status shows `1/3`, `3/3 ✓`; the house's notify email gets a message when complete.
 4. For inspections: **Register 名簿** → filter → **Print / Save PDF** or **Download CSV**.
+   **View copy** under a passport number opens that guest's passport photo (the link is left out of the printout).
 
 ## Legal notes
 - Keep records for **3 years** — don't delete rows or photos before then.
