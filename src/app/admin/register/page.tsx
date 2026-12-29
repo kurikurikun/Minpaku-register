@@ -48,7 +48,17 @@ export default async function RegisterPage({ searchParams }: { searchParams: Reg
               <tbody className="divide-y divide-black/5">
                 {rows.map((r, i) => (
                   <tr key={i} className="align-top">
-                    {cols.map(([k]) => <td key={k} className="whitespace-pre-wrap px-2 py-1.5">{r[k]}</td>)}
+                    {cols.map(([k]) => (
+                      <td key={k} className="whitespace-pre-wrap px-2 py-1.5">
+                        {r[k]}
+                        {/* Served through the app, so co-hosts without access to the Drive folder can open it too. */}
+                        {k === 'passport_no' && r.passport_file_id && (
+                          <a href={`/api/admin/photo/${r.passport_file_id}`} target="_blank" rel="noreferrer" aria-label={`View passport copy: ${r.full_name}`} className="no-print block whitespace-nowrap py-1 font-medium underline underline-offset-2">
+                            写し View copy
+                          </a>
+                        )}
+                      </td>
+                    ))}
                   </tr>
                 ))}
               </tbody>
